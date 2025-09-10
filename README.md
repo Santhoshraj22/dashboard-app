@@ -1,12 +1,33 @@
-# React + Vite
+ Dashboard App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ Setup Instructions
 
-Currently, two official plugins are available:
+1. Install dependencies:
+    bash
+    npm install
+    
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+2. Run development server:
+    bash
+    npm run dev
+    
 
-## Expanding the ESLint configuration
+3. Open app in browser:  
+    [http://localhost:3000](http://localhost:5173) using vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ Features
+
+- Login & Authentication
+- Dashboard with:
+    - Product Board (Kanban style with drag & drop)
+    - Product List (with infinite scroll & virtualization)
+- Logout
+- Access control
+
+ Technologies
+
+- React.js
+- Redux Toolkit
+- Tailwind CSS
+- React Beautiful DnD
+- Ant Design
